@@ -1,0 +1,24 @@
+:root { font-family: system-ui, sans-serif; color: #1e293b; background: #f1f5f9; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+section { background: white; padding: 20px; border-radius: 12px; margin: 16px 0; }
+label { display: block; margin-top: 12px; }
+input, select, button { font: inherit; padding: 8px; }
+input, select { max-width: 100%; }
+button { cursor: pointer; margin: 6px 8px 6px 0; }
+:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+ul { list-style: none; padding: 0; }
+li { border-bottom: 1px solid #cbd5e1; padding: 12px 0; overflow-wrap: anywhere; }
+.error, [role="alert"] { color: #b91c1c; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.filter-group { margin: 12px 0 0; }
+.group-label { margin: 0 0 4px; font-size: 0.95rem; }
+button.is-active, button[aria-pressed="true"].is-active { background: #174d6a; color: #fff; border-color: #174d6a; }
+.task-item.is-completed .task-title { text-decoration: line-through; }
+.task-item.is-completed { border-left: 4px solid #2f7a4d; padding-left: 12px; }
+.task-title { margin: 0 0 4px; font-size: 1.05rem; }
+.task-meta { margin: 0 0 8px; color: #475569; }
+.empty { font-weight: 600; }
+.error { margin: 4px 0 0; }
+.message { min-height: 1.5em; color: #166534; }
